@@ -1,0 +1,16 @@
+{
+  "name": "cypress-api-tests",
+  "version": "1.0.0",
+  "description": "API test suite covering a full booking (create-to-cancel) lifecycle on the public Restful-Booker API, using Cypress.",
+  "scripts": {
+    "test": "cypress run",
+    "test:open": "cypress open",
+    "test:lifecycle": "cypress run --spec 'cypress/e2e/booking-lifecycle.cy.js'"
+  },
+  "keywords": ["cypress", "api-testing", "qa", "automation", "rest"],
+  "author": "Mohamad Kais",
+  "license": "MIT",
+  "devDependencies": {
+    "cypress": "^13.13.0"
+  }
+}

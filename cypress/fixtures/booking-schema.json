@@ -1,0 +1,8 @@
+{
+  "firstname": "string",
+  "lastname": "string",
+  "totalprice": "number",
+  "depositpaid": "boolean",
+  "bookingdates": "object",
+  "additionalneeds": "string"
+}
